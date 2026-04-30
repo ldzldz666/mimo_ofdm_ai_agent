@@ -1,0 +1,16 @@
+{
+  "seed": 7,
+  "tx_antennas": 2,
+  "rx_antennas": 2,
+  "subcarriers": 32,
+  "ofdm_symbols": 20,
+  "snr_db": [0, 5, 10, 15, 20],
+  "modulations": ["BPSK", "QPSK", "16QAM"],
+  "channels": ["AWGN", "Rayleigh", "Rician"],
+  "detectors": ["ZF", "MMSE", "ML"],
+  "rounds": 3,
+  "top_k": 4,
+  "target_ber": 0.02,
+  "rician_k": 4.0
+}
+

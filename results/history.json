@@ -1,0 +1,1577 @@
+[
+  {
+    "modulation": "BPSK",
+    "channel": "AWGN",
+    "detector": "ZF",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.038125000000000006,
+    "high_snr_ber": 0.0,
+    "score": 0.009343750000000001,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.1625,
+        "bit_errors": 208,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.02734375,
+        "bit_errors": 35,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.00078125,
+        "bit_errors": 1,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1280
+      }
+    ],
+    "bits_per_snr": 1280,
+    "round": 1
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "AWGN",
+    "detector": "MMSE",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.038125000000000006,
+    "high_snr_ber": 0.0,
+    "score": 0.009343750000000001,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.1625,
+        "bit_errors": 208,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.02734375,
+        "bit_errors": 35,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.00078125,
+        "bit_errors": 1,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1280
+      }
+    ],
+    "bits_per_snr": 1280,
+    "round": 1
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "AWGN",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.038125000000000006,
+    "high_snr_ber": 0.0,
+    "score": 0.009343750000000001,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.1625,
+        "bit_errors": 208,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.02734375,
+        "bit_errors": 35,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.00078125,
+        "bit_errors": 1,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1280
+      }
+    ],
+    "bits_per_snr": 1280,
+    "round": 1
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "Rayleigh",
+    "detector": "ZF",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.0771875,
+    "high_snr_ber": 0.0046875,
+    "score": 0.027703125,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.2109375,
+        "bit_errors": 270,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.10625,
+        "bit_errors": 136,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.04296875,
+        "bit_errors": 55,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.02109375,
+        "bit_errors": 27,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0046875,
+        "bit_errors": 6,
+        "total_bits": 1280
+      }
+    ],
+    "bits_per_snr": 1280,
+    "round": 1
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "Rayleigh",
+    "detector": "MMSE",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.04875,
+    "high_snr_ber": 0.00234375,
+    "score": 0.015406249999999996,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.14375,
+        "bit_errors": 184,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.0609375,
+        "bit_errors": 78,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.0234375,
+        "bit_errors": 30,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.01328125,
+        "bit_errors": 17,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.00234375,
+        "bit_errors": 3,
+        "total_bits": 1280
+      }
+    ],
+    "bits_per_snr": 1280,
+    "round": 1
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "Rayleigh",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.035625000000000004,
+    "high_snr_ber": 0.00078125,
+    "score": 0.009250000000000001,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.128125,
+        "bit_errors": 164,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.03984375,
+        "bit_errors": 51,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.00703125,
+        "bit_errors": 9,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.00234375,
+        "bit_errors": 3,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.00078125,
+        "bit_errors": 1,
+        "total_bits": 1280
+      }
+    ],
+    "bits_per_snr": 1280,
+    "round": 1
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "Rician",
+    "detector": "ZF",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.1265625,
+    "high_snr_ber": 0.01171875,
+    "score": 0.052015624999999996,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.29453125,
+        "bit_errors": 377,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.1875,
+        "bit_errors": 240,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.0875,
+        "bit_errors": 112,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0515625,
+        "bit_errors": 66,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.01171875,
+        "bit_errors": 15,
+        "total_bits": 1280
+      }
+    ],
+    "bits_per_snr": 1280,
+    "round": 1
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "Rician",
+    "detector": "MMSE",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.07234375,
+    "high_snr_ber": 0.0078125,
+    "score": 0.029132812499999997,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.16875,
+        "bit_errors": 216,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.11875,
+        "bit_errors": 152,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.0421875,
+        "bit_errors": 54,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.02421875,
+        "bit_errors": 31,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0078125,
+        "bit_errors": 10,
+        "total_bits": 1280
+      }
+    ],
+    "bits_per_snr": 1280,
+    "round": 1
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "Rician",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.04703125,
+    "high_snr_ber": 0.0,
+    "score": 0.012460937499999998,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.1578125,
+        "bit_errors": 202,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.06640625,
+        "bit_errors": 85,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.0078125,
+        "bit_errors": 10,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.003125,
+        "bit_errors": 4,
+        "total_bits": 1280
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1280
+      }
+    ],
+    "bits_per_snr": 1280,
+    "round": 1
+  },
+  {
+    "modulation": "QPSK",
+    "channel": "AWGN",
+    "detector": "ZF",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 4,
+    "average_ber": 0.07414062499999999,
+    "high_snr_ber": 0.0,
+    "score": 0.017949218749999996,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.25703125,
+        "bit_errors": 658,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.1046875,
+        "bit_errors": 268,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.008984375,
+        "bit_errors": 23,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 2560
+      }
+    ],
+    "bits_per_snr": 2560,
+    "round": 1
+  },
+  {
+    "modulation": "QPSK",
+    "channel": "AWGN",
+    "detector": "MMSE",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 4,
+    "average_ber": 0.07414062499999999,
+    "high_snr_ber": 0.0,
+    "score": 0.017949218749999996,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.25703125,
+        "bit_errors": 658,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.1046875,
+        "bit_errors": 268,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.008984375,
+        "bit_errors": 23,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 2560
+      }
+    ],
+    "bits_per_snr": 2560,
+    "round": 1
+  },
+  {
+    "modulation": "QPSK",
+    "channel": "AWGN",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 4,
+    "average_ber": 0.07414062499999999,
+    "high_snr_ber": 0.0,
+    "score": 0.017949218749999996,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.25703125,
+        "bit_errors": 658,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.1046875,
+        "bit_errors": 268,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.008984375,
+        "bit_errors": 23,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 2560
+      }
+    ],
+    "bits_per_snr": 2560,
+    "round": 1
+  },
+  {
+    "modulation": "QPSK",
+    "channel": "Rayleigh",
+    "detector": "ZF",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 4,
+    "average_ber": 0.113359375,
+    "high_snr_ber": 0.01171875,
+    "score": 0.04339453125,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.26328125,
+        "bit_errors": 674,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.168359375,
+        "bit_errors": 431,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.084765625,
+        "bit_errors": 217,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.038671875,
+        "bit_errors": 99,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.01171875,
+        "bit_errors": 30,
+        "total_bits": 2560
+      }
+    ],
+    "bits_per_snr": 2560,
+    "round": 1
+  },
+  {
+    "modulation": "QPSK",
+    "channel": "Rayleigh",
+    "detector": "MMSE",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 4,
+    "average_ber": 0.0846875,
+    "high_snr_ber": 0.005859375,
+    "score": 0.027499999999999997,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.214453125,
+        "bit_errors": 549,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.120703125,
+        "bit_errors": 309,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.059375,
+        "bit_errors": 152,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.023046875,
+        "bit_errors": 59,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.005859375,
+        "bit_errors": 15,
+        "total_bits": 2560
+      }
+    ],
+    "bits_per_snr": 2560,
+    "round": 1
+  },
+  {
+    "modulation": "QPSK",
+    "channel": "Rayleigh",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 4,
+    "average_ber": 0.071796875,
+    "high_snr_ber": 0.000390625,
+    "score": 0.017519531249999994,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.208984375,
+        "bit_errors": 535,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.108203125,
+        "bit_errors": 277,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.03515625,
+        "bit_errors": 90,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.00625,
+        "bit_errors": 16,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.000390625,
+        "bit_errors": 1,
+        "total_bits": 2560
+      }
+    ],
+    "bits_per_snr": 2560,
+    "round": 1
+  },
+  {
+    "modulation": "QPSK",
+    "channel": "Rician",
+    "detector": "ZF",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 4,
+    "average_ber": 0.17640625,
+    "high_snr_ber": 0.025390625,
+    "score": 0.07913281249999998,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.36640625,
+        "bit_errors": 938,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.255078125,
+        "bit_errors": 653,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.160546875,
+        "bit_errors": 411,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.074609375,
+        "bit_errors": 191,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.025390625,
+        "bit_errors": 65,
+        "total_bits": 2560
+      }
+    ],
+    "bits_per_snr": 2560,
+    "round": 1
+  },
+  {
+    "modulation": "QPSK",
+    "channel": "Rician",
+    "detector": "MMSE",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 4,
+    "average_ber": 0.11187500000000002,
+    "high_snr_ber": 0.01796875,
+    "score": 0.049125,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.23828125,
+        "bit_errors": 610,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.165234375,
+        "bit_errors": 423,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.099609375,
+        "bit_errors": 255,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.03828125,
+        "bit_errors": 98,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.01796875,
+        "bit_errors": 46,
+        "total_bits": 2560
+      }
+    ],
+    "bits_per_snr": 2560,
+    "round": 1
+  },
+  {
+    "modulation": "QPSK",
+    "channel": "Rician",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 4,
+    "average_ber": 0.08929687499999998,
+    "high_snr_ber": 0.00078125,
+    "score": 0.024035156249999988,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.249609375,
+        "bit_errors": 639,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.145703125,
+        "bit_errors": 373,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.048046875,
+        "bit_errors": 123,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.00234375,
+        "bit_errors": 6,
+        "total_bits": 2560
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.00078125,
+        "bit_errors": 2,
+        "total_bits": 2560
+      }
+    ],
+    "bits_per_snr": 2560,
+    "round": 1
+  },
+  {
+    "modulation": "16QAM",
+    "channel": "AWGN",
+    "detector": "ZF",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 8,
+    "average_ber": 0.14734374999999997,
+    "high_snr_ber": 0.00078125,
+    "score": 0.03635156249999998,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.362109375,
+        "bit_errors": 1854,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.233984375,
+        "bit_errors": 1198,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.11015625,
+        "bit_errors": 564,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0296875,
+        "bit_errors": 152,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.00078125,
+        "bit_errors": 4,
+        "total_bits": 5120
+      }
+    ],
+    "bits_per_snr": 5120,
+    "round": 1
+  },
+  {
+    "modulation": "16QAM",
+    "channel": "AWGN",
+    "detector": "MMSE",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 8,
+    "average_ber": 0.1534765625,
+    "high_snr_ber": 0.0009765625,
+    "score": 0.03869335937499999,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.362890625,
+        "bit_errors": 1858,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.25703125,
+        "bit_errors": 1316,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.116015625,
+        "bit_errors": 594,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.03046875,
+        "bit_errors": 156,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0009765625,
+        "bit_errors": 5,
+        "total_bits": 5120
+      }
+    ],
+    "bits_per_snr": 5120,
+    "round": 1
+  },
+  {
+    "modulation": "16QAM",
+    "channel": "AWGN",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 8,
+    "average_ber": 0.14734374999999997,
+    "high_snr_ber": 0.00078125,
+    "score": 0.03635156249999998,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.362109375,
+        "bit_errors": 1854,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.233984375,
+        "bit_errors": 1198,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.11015625,
+        "bit_errors": 564,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0296875,
+        "bit_errors": 152,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.00078125,
+        "bit_errors": 4,
+        "total_bits": 5120
+      }
+    ],
+    "bits_per_snr": 5120,
+    "round": 1
+  },
+  {
+    "modulation": "16QAM",
+    "channel": "Rayleigh",
+    "detector": "ZF",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 8,
+    "average_ber": 0.19199218749999997,
+    "high_snr_ber": 0.0345703125,
+    "score": 0.08576757812499998,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.3802734375,
+        "bit_errors": 1947,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.2818359375,
+        "bit_errors": 1443,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.1716796875,
+        "bit_errors": 879,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0916015625,
+        "bit_errors": 469,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0345703125,
+        "bit_errors": 177,
+        "total_bits": 5120
+      }
+    ],
+    "bits_per_snr": 5120,
+    "round": 1
+  },
+  {
+    "modulation": "16QAM",
+    "channel": "Rayleigh",
+    "detector": "MMSE",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 8,
+    "average_ber": 0.17234374999999996,
+    "high_snr_ber": 0.030078125,
+    "score": 0.07439843749999998,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.336328125,
+        "bit_errors": 1722,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.2525390625,
+        "bit_errors": 1293,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.1599609375,
+        "bit_errors": 819,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0828125,
+        "bit_errors": 424,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.030078125,
+        "bit_errors": 154,
+        "total_bits": 5120
+      }
+    ],
+    "bits_per_snr": 5120,
+    "round": 1
+  },
+  {
+    "modulation": "16QAM",
+    "channel": "Rayleigh",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 8,
+    "average_ber": 0.1607421875,
+    "high_snr_ber": 0.0138671875,
+    "score": 0.05412695312499999,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.3427734375,
+        "bit_errors": 1755,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.2455078125,
+        "bit_errors": 1257,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.145703125,
+        "bit_errors": 746,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.055859375,
+        "bit_errors": 286,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0138671875,
+        "bit_errors": 71,
+        "total_bits": 5120
+      }
+    ],
+    "bits_per_snr": 5120,
+    "round": 1
+  },
+  {
+    "modulation": "16QAM",
+    "channel": "Rician",
+    "detector": "ZF",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 8,
+    "average_ber": 0.25949218749999997,
+    "high_snr_ber": 0.0798828125,
+    "score": 0.15470507812499995,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.4310546875,
+        "bit_errors": 2207,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.3501953125,
+        "bit_errors": 1793,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.266796875,
+        "bit_errors": 1366,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.16953125,
+        "bit_errors": 868,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0798828125,
+        "bit_errors": 409,
+        "total_bits": 5120
+      }
+    ],
+    "bits_per_snr": 5120,
+    "round": 1
+  },
+  {
+    "modulation": "16QAM",
+    "channel": "Rician",
+    "detector": "MMSE",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 8,
+    "average_ber": 0.2146875,
+    "high_snr_ber": 0.06953125,
+    "score": 0.128671875,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.34375,
+        "bit_errors": 1760,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.287890625,
+        "bit_errors": 1474,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.2234375,
+        "bit_errors": 1144,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.148828125,
+        "bit_errors": 762,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.06953125,
+        "bit_errors": 356,
+        "total_bits": 5120
+      }
+    ],
+    "bits_per_snr": 5120,
+    "round": 1
+  },
+  {
+    "modulation": "16QAM",
+    "channel": "Rician",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 8,
+    "average_ber": 0.19457031249999998,
+    "high_snr_ber": 0.0251953125,
+    "score": 0.07729492187499999,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.365234375,
+        "bit_errors": 1870,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.2810546875,
+        "bit_errors": 1439,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.2060546875,
+        "bit_errors": 1055,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0953125,
+        "bit_errors": 488,
+        "total_bits": 5120
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0251953125,
+        "bit_errors": 129,
+        "total_bits": 5120
+      }
+    ],
+    "bits_per_snr": 5120,
+    "round": 1
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "Rayleigh",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.037625000000000006,
+    "high_snr_ber": 0.0,
+    "score": 0.009168750000000002,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.1375,
+        "bit_errors": 220,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.041875,
+        "bit_errors": 67,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.00875,
+        "bit_errors": 14,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1600
+      }
+    ],
+    "bits_per_snr": 1600,
+    "round": 2
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "AWGN",
+    "detector": "ZF",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.044,
+    "high_snr_ber": 0.0,
+    "score": 0.011399999999999999,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.179375,
+        "bit_errors": 287,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.04,
+        "bit_errors": 64,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.000625,
+        "bit_errors": 1,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1600
+      }
+    ],
+    "bits_per_snr": 1600,
+    "round": 2
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "AWGN",
+    "detector": "MMSE",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.044,
+    "high_snr_ber": 0.0,
+    "score": 0.011399999999999999,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.179375,
+        "bit_errors": 287,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.04,
+        "bit_errors": 64,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.000625,
+        "bit_errors": 1,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1600
+      }
+    ],
+    "bits_per_snr": 1600,
+    "round": 2
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "AWGN",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.044,
+    "high_snr_ber": 0.0,
+    "score": 0.011399999999999999,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.179375,
+        "bit_errors": 287,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.04,
+        "bit_errors": 64,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.000625,
+        "bit_errors": 1,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1600
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1600
+      }
+    ],
+    "bits_per_snr": 1600,
+    "round": 2
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "Rayleigh",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.0353125,
+    "high_snr_ber": 0.0,
+    "score": 0.008359374999999999,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.12708333333333333,
+        "bit_errors": 244,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.041666666666666664,
+        "bit_errors": 80,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.0078125,
+        "bit_errors": 15,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1920
+      }
+    ],
+    "bits_per_snr": 1920,
+    "round": 3
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "AWGN",
+    "detector": "ZF",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.03822916666666666,
+    "high_snr_ber": 0.0,
+    "score": 0.00938020833333333,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.14791666666666667,
+        "bit_errors": 284,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.041666666666666664,
+        "bit_errors": 80,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.0015625,
+        "bit_errors": 3,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1920
+      }
+    ],
+    "bits_per_snr": 1920,
+    "round": 3
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "AWGN",
+    "detector": "MMSE",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.03822916666666666,
+    "high_snr_ber": 0.0,
+    "score": 0.00938020833333333,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.14791666666666667,
+        "bit_errors": 284,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.041666666666666664,
+        "bit_errors": 80,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.0015625,
+        "bit_errors": 3,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1920
+      }
+    ],
+    "bits_per_snr": 1920,
+    "round": 3
+  },
+  {
+    "modulation": "BPSK",
+    "channel": "AWGN",
+    "detector": "ML",
+    "tx_antennas": 2,
+    "rx_antennas": 2,
+    "spectral_efficiency_bits_per_hz": 2,
+    "average_ber": 0.03822916666666666,
+    "high_snr_ber": 0.0,
+    "score": 0.00938020833333333,
+    "ber_curve": [
+      {
+        "snr_db": 0.0,
+        "ber": 0.14791666666666667,
+        "bit_errors": 284,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 5.0,
+        "ber": 0.041666666666666664,
+        "bit_errors": 80,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 10.0,
+        "ber": 0.0015625,
+        "bit_errors": 3,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 15.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1920
+      },
+      {
+        "snr_db": 20.0,
+        "ber": 0.0,
+        "bit_errors": 0,
+        "total_bits": 1920
+      }
+    ],
+    "bits_per_snr": 1920,
+    "round": 3
+  }
+]
